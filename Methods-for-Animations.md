@@ -41,6 +41,6 @@ animation:getDT()
 
 	- get the time
 
-animation:getAnimation
+animation:getAnimation()
 
 	- get the name
